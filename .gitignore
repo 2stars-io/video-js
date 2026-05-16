@@ -1,0 +1,20 @@
+# ── Build artifacts ────────────────────────────────────────────────
+node_modules/
+dist/
+*.log
+
+# ── Editor / OS ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ── Local-only ────────────────────────────────────────────────────
+.env
+.env.*
+*.local
+
+# ── Test artifacts ────────────────────────────────────────────────
+coverage/
+*.tsbuildinfo

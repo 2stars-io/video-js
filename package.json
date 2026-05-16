@@ -1,0 +1,54 @@
+{
+  "name": "@2stars/video-js",
+  "version": "0.4.0",
+  "description": "2Stars WebRTC + messaging core JavaScript SDK. Powers @2stars/video-react and direct browser integrations.",
+  "type": "module",
+  "main": "src/StarsClient.js",
+  "module": "src/StarsClient.js",
+  "types": "src/StarsClient.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/StarsClient.d.ts",
+      "import": "./src/StarsClient.js",
+      "default": "./src/StarsClient.js"
+    },
+    "./HebbsClient": "./src/HebbsClient.js",
+    "./Room": "./src/Room.js",
+    "./Peer": "./src/Peer.js",
+    "./Message": "./src/Message.js",
+    "./VerifAIClient": "./src/VerifAIClient.js"
+  },
+  "files": [
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "mediasoup-client": "^3.7.0",
+    "socket.io-client": "^4.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2stars-io/video-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/2stars-io/video-js/issues"
+  },
+  "homepage": "https://github.com/2stars-io/video-js#readme",
+  "keywords": [
+    "2stars",
+    "webrtc",
+    "video",
+    "sfu",
+    "mediasoup",
+    "broadcasting",
+    "transcription",
+    "ai-assistant",
+    "e2e-encryption"
+  ],
+  "license": "MIT",
+  "author": "2Stars",
+  "publishConfig": {
+    "access": "public"
+  }
+}
